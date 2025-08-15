@@ -1,11 +1,27 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import Services from "../components/Services.astro";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Početna">
+  <Hero
+    title="Dobrodošla na novu stranicu!"
+    subtitle="Tailwind je podešen, a struktura je spremna. Krenimo dodavati sadržaj i dizajn."
+    primaryHref="#kontakt"
+    primaryLabel="Zatraži ponudu"
+    secondaryHref="/o-nama"
+    secondaryLabel="O nama"
+  />
+
+  <Services />
+
+  <section class="mx-auto max-w-5xl px-4 py-10">
+    <h2 class="text-2xl font-semibold text-gray-900">Što dalje?</h2>
+    <ul class="mt-4 list-disc pl-6 text-gray-700 space-y-2">
+      <li>Dodaj sekciju s uslugama / proizvodima</li>
+      <li>Ubaci kontakt formu ili link na WhatsApp</li>
+      <li>Dodaj galeriju ili listu referenci</li>
+    </ul>
+  </section>
 </Layout>

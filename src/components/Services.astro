@@ -1,0 +1,38 @@
+---
+const services = [
+  {
+    title: "Brza izrada web stranica",
+    description: "Kreiramo responzivne i optimizirane web stranice po mjeri.",
+    icon: "🌐",
+  },
+  {
+    title: "SEO optimizacija",
+    description: "Pomažemo da vas Google pronađe i prikaže na vrhu rezultata.",
+    icon: "🚀",
+  },
+  {
+    title: "Podrška i održavanje",
+    description: "Stalna tehnička podrška i ažuriranje vaših web stranica.",
+    icon: "🛠️",
+  },
+];
+---
+
+<section class="py-14 bg-gray-50">
+  <div class="mx-auto max-w-5xl px-4">
+    <h2 class="text-3xl font-bold text-center text-gray-900">Naše usluge</h2>
+    <p class="mt-3 text-center text-gray-600">
+      Pružamo kompletna rješenja za vašu online prisutnost.
+    </p>
+
+    <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {services.map((service) => (
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <div class="text-4xl mb-4">{service.icon}</div>
+          <h3 class="text-xl font-semibold text-gray-800">{service.title}</h3>
+          <p class="mt-2 text-gray-600">{service.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

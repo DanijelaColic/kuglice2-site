@@ -1,0 +1,33 @@
+---
+const {
+  title = "Dobrodošla na novu stranicu!",
+  subtitle = "Brza, moderna i responzivna web stranica u Astu + Tailwindu.",
+  primaryHref = "#",
+  primaryLabel = "Kontaktiraj nas",
+  secondaryHref = "/o-nama",
+  secondaryLabel = "Saznaj više",
+} = Astro.props;
+---
+
+<section class="py-14">
+  <div class="mx-auto max-w-5xl px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-blue-700">
+      {title}
+    </h1>
+
+    <p class="mt-4 text-lg text-gray-600">
+      {subtitle}
+    </p>
+
+    <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href={primaryHref}
+         class="inline-block rounded-lg bg-green-600 px-6 py-3 font-medium text-white hover:bg-green-700">
+        {primaryLabel}
+      </a>
+      <a href={secondaryHref}
+         class="inline-block rounded-lg border border-gray-300 px-6 py-3 font-medium text-gray-700 hover:bg-gray-50">
+        {secondaryLabel}
+      </a>
+    </div>
+  </div>
+</section>
